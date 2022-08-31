@@ -2,6 +2,8 @@ hello hello world go/links
 
 go/links
 
+[go/links](https://www.golinks.io/links)
+
 http://go/links
 
 go/go/links
